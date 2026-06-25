@@ -17,8 +17,9 @@
 #define POINTING_DEVICE_INVERT_Y
 #define POINTING_DEVICE_INVERT_X
 
-// when flashing for the first time, both halves need to be flashed for master / slave definition
-// #define MASTER_LEFT
-#define SPLIT_HAND_RIGHT
-#undef SPLIT_USB_DETECT
-#undef SPLIT_USB_TIMEOUT
+#define SPLIT_USB_DETECT
+#define SPLIT_USB_DETECT_TIMEOUT 800
+
+#define RGB_MATRIX_TIMEOUT 120000
+
+#define TAPPING_TERM 250

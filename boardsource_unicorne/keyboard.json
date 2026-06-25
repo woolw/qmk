@@ -6,7 +6,7 @@
     "diode_direction": "COL2ROW",
     "features": {
         "audio": false,
-        "bootmagic": false,
+        "bootmagic": true,
         "encoder": false,
         "extrakey": true,
         "mousekey": false,
@@ -61,9 +61,10 @@
             "gradient_up_down": true
         },
         "default": {
-            "animation": "alphas_mods"
+            "animation": "alphas_mods",
+            "val": 90
         },
-        "max_brightness": 150,
+        "max_brightness": 90,
         "split_count": [27, 27],
         "driver": "ws2812",
         "layout": [
