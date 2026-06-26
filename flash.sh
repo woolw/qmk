@@ -13,6 +13,7 @@ echo "Copying latest files..."
 cp "$REPO/config.h" "$REPO/keyboard.json" "$QMK/"
 mkdir -p "$QMK/keymaps/$KM"
 cp "$REPO/keymap.c" "$QMK/keymaps/$KM/"
+rm -f "$QMK/keymaps/$KM/config.h"
 
 qmk compile -kb "$KB" -km "$KM"
 
